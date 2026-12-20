@@ -1,619 +1,832 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Sreelekha Guda - Full-Stack Developer | React, Java, Spring Boot</title>
-<meta name="description" content="Full-stack developer building React + TypeScript front ends and Spring Boot / Kafka backends. Portfolio of distributed systems, applied AI/ML and shipped web applications." />
-<meta name="author" content="Sreelekha Guda" />
-<meta name="theme-color" content="#080c17" />
-<meta property="og:title" content="Sreelekha Guda - Full-Stack Developer" />
-<meta property="og:description" content="React + TypeScript front ends, Spring Boot and Kafka backends, applied AI/ML." />
-<meta property="og:type" content="profile" />
-<meta property="og:url" content="https://sreelekha-22.github.io/Sreelekha-Full-Stack-Developer-Portfolio/" />
-<meta property="og:image" content="https://sreelekha-22.github.io/Sreelekha-Full-Stack-Developer-Portfolio/og-image.png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Sreelekha Guda - Full-Stack Developer" />
-<meta name="twitter:description" content="React + TypeScript front ends, Spring Boot and Kafka backends, applied AI/ML." />
-<meta name="twitter:image" content="https://sreelekha-22.github.io/Sreelekha-Full-Stack-Developer-Portfolio/og-image.png" />
-<link rel="icon" href="favicon.svg" type="image/svg+xml" />
-<link rel="apple-touch-icon" href="og-image.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
-<style>
-:root {
-  --bg: #080c17;
-  --bg-alt: #0d1220;
-  --card: #111827;
-  --card-hover: #151d30;
-  --line: #1f2942;
-  --line-soft: #182238;
-  --txt: #eaeffb;
-  --muted: #94a3c4;
-  --dim: #7d8ba8;
-  --acc: #5ba3ff;
-  --acc-2: #8b5cff;
-  --green: #2fbf6f;
-  --orange: #ff9f43;
-  --pink: #ff5c8a;
-  --radius: 14px;
-  --maxw: 1120px;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  * { animation: none !important; transition: none !important; }
-}
-body {
-  background: var(--bg);
-  color: var(--txt);
-  font: 16px/1.65 "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  -webkit-font-smoothing: antialiased;
-}
-a { color: var(--acc); text-decoration: none; }
-a:hover { text-decoration: underline; }
-:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; border-radius: 4px; }
-.mono { font-family: "JetBrains Mono", monospace; }
-.skip { position: absolute; left: -9999px; }
-.skip:focus { left: 12px; top: 12px; background: var(--card); padding: 10px 16px; border-radius: 8px; z-index: 200; }
-.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>J Nigazh Drescothick | Aspiring  Full Stack Developer</title>
+  <meta name="description"
+    content="Portfolio of J Nigazh Drescothick, an aspiring  Full Stack Developer with project experience in Java, Spring Boot, PostgreSQL, REST APIs and React.js." />
+  <meta name="author" content="J Nigazh Drescothick" />
+  <meta name="theme-color" content="#080c17" />
+  <meta property="og:title" content="J Nigazh Drescothick | Aspiring  Full Stack Developer" />
+  <meta property="og:description" content="Portfolio of J Nigazh Drescothick, an aspiring  Full Stack Developer." />
+  <meta property="og:type" content="profile" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="J Nigazh Drescothick | Aspiring  Full Stack Developer" />
+  <meta name="twitter:description" content="Portfolio of J Nigazh Drescothick, an aspiring  Full Stack Developer." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #080c17;
+      --bg-alt: #0d1220;
+      --card: #111827;
+      --card-hover: #151d30;
+      --line: #1f2942;
+      --line-soft: #182238;
+      --txt: #eaeffb;
+      --muted: #94a3c4;
+      --dim: #7d8ba8;
+      --acc: #5ba3ff;
+      --acc-2: #8b5cff;
+      --green: #2fbf6f;
+      --orange: #ff9f43;
+      --pink: #ff5c8a;
+      --radius: 14px;
+      --maxw: 1120px;
+    }
 
-/* ---------- NAV ---------- */
-header {
-  position: sticky; top: 0; z-index: 100;
-  background: rgba(8,12,23,.86);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--line);
-}
-.nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; gap: 16px; }
-.brand { font-weight: 700; font-size: 1.05rem; color: var(--txt); }
-.brand span { color: var(--acc); }
-.nav-links { display: flex; gap: 26px; align-items: center; }
-.nav-links a { color: var(--muted); font-size: .92rem; font-weight: 500; }
-.nav-links a:hover { color: var(--txt); text-decoration: none; }
-@media (max-width: 760px) { .nav-links a.nav-hide { display: none; } }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-/* ---------- HERO ---------- */
-.hero { padding: 92px 0 76px; position: relative; overflow: hidden; }
-.hero::before {
-  content: ""; position: absolute; top: -200px; left: 50%; transform: translateX(-50%);
-  width: 820px; height: 520px;
-  background: radial-gradient(ellipse, rgba(91,163,255,.14), transparent 68%);
-  pointer-events: none;
-}
-.hero-inner { position: relative; }
-.eyebrow {
-  display: inline-flex; align-items: center; gap: 8px;
-  font-size: .82rem; font-weight: 600; letter-spacing: .03em;
-  color: var(--green); background: rgba(47,191,111,.09);
-  border: 1px solid rgba(47,191,111,.24);
-  padding: 5px 14px; border-radius: 999px; margin-bottom: 24px;
-}
-.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 8px var(--green); }
-h1 { font-size: clamp(2.35rem, 6.2vw, 3.6rem); line-height: 1.08; letter-spacing: -.035em; font-weight: 800; margin-bottom: 22px; }
-h1 .grad { background: linear-gradient(100deg, var(--acc), var(--acc-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.hero p.lead { color: var(--muted); font-size: 1.12rem; max-width: 68ch; margin-bottom: 14px; }
-.hero p.lead strong { color: var(--txt); font-weight: 600; }
-.ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-.btn {
-  display: inline-flex; align-items: center; gap: 8px;
-  padding: 11px 22px; border-radius: 10px;
-  font-weight: 600; font-size: .95rem; border: 1px solid transparent;
-  transition: transform .15s ease, background .15s ease, border-color .15s ease;
-}
-.btn:hover { text-decoration: none; transform: translateY(-2px); }
-.btn.main { background: linear-gradient(100deg, var(--acc), var(--acc-2)); color: #fff; box-shadow: 0 6px 22px -8px rgba(91,163,255,.6); }
-.btn.ghost { border-color: var(--line); color: var(--txt); background: var(--card); }
-.btn.ghost:hover { border-color: var(--acc); }
+    html {
+      scroll-behavior: smooth;
+    }
 
-/* ---------- STATS ---------- */
-.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px,1fr)); gap: 14px; margin-top: 50px; }
-.stat { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
-.stat .n { font-size: 1.75rem; font-weight: 800; letter-spacing: -.02em; color: var(--acc); }
-.stat .l { font-size: .82rem; color: var(--muted); margin-top: 2px; }
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
 
-/* ---------- SECTIONS ---------- */
-section { padding: 68px 0; }
-.sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 28px; flex-wrap: wrap; }
-h2 { font-size: 1.6rem; letter-spacing: -.02em; font-weight: 700; }
-h2 .num { color: var(--acc); font-family: "JetBrains Mono", monospace; font-size: .95rem; margin-right: 10px; }
-.sec-sub { color: var(--muted); font-size: .93rem; max-width: 62ch; }
-.subsection { margin-top: 40px; }
-.subsection > h3 { font-size: 1.05rem; color: var(--muted); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 16px; }
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
 
-/* ---------- CAPABILITIES ---------- */
-.caps { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap: 16px; }
-.cap { background: var(--bg-alt); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; }
-.cap h4 { font-size: .95rem; margin-bottom: 8px; color: var(--txt); }
-.cap p { color: var(--muted); font-size: .9rem; }
+    body {
+      background: var(--bg);
+      color: var(--txt);
+      font: 16px/1.65 "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
 
-/* ---------- CARDS ---------- */
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px,1fr)); gap: 18px; }
-.card {
-  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-  padding: 24px; display: flex; flex-direction: column; position: relative;
-  border-left: 3px solid var(--line);
-  transition: border-color .2s ease, transform .2s ease, background .2s ease;
-}
-.card:hover { transform: translateY(-3px); background: var(--card-hover); border-color: var(--acc); border-left-color: var(--acc); }
-.card.featured { grid-column: 1 / -1; border-left-color: var(--acc); background: linear-gradient(160deg, rgba(91,163,255,.07), var(--card) 55%); border-color: rgba(91,163,255,.28); }
-.card.ml { border-left-color: var(--acc-2); }
-.card.ml:hover { border-color: var(--acc-2); border-left-color: var(--acc-2); }
-.card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
-.card h3 { font-size: 1.12rem; font-weight: 700; letter-spacing: -.01em; }
-.card h3 a { color: var(--txt); }
-.card h3 a:hover { color: var(--acc); text-decoration: none; }
-.badge {
-  font-size: .67rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em;
-  padding: 3px 9px; border-radius: 5px; white-space: nowrap; flex-shrink: 0;
-  background: rgba(91,163,255,.12); color: var(--acc); border: 1px solid rgba(91,163,255,.25);
-}
-.badge.ai { background: rgba(139,92,255,.12); color: #a78bfa; border-color: rgba(139,92,255,.3); }
-.badge.web { background: rgba(47,191,111,.12); color: var(--green); border-color: rgba(47,191,111,.3); }
-.card > p { color: var(--muted); font-size: .92rem; margin-bottom: 14px; }
-.feats { list-style: none; display: flex; flex-direction: column; gap: 7px; margin-bottom: 16px; }
-.feats li { position: relative; padding-left: 20px; font-size: .885rem; color: var(--muted); }
-.feats li::before { content: "▸"; position: absolute; left: 2px; color: var(--acc); font-size: .75rem; }
-.card.ml .feats li::before { color: var(--acc-2); }
-.feats li b { color: var(--txt); font-weight: 600; }
-.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
-.tag { font-size: .73rem; padding: 3px 10px; border-radius: 999px; background: var(--bg-alt); border: 1px solid var(--line); color: var(--muted); }
-.card-links { display: flex; gap: 14px; margin-top: 14px; font-size: .86rem; font-weight: 600; }
+    a {
+      color: var(--acc);
+      text-decoration: none;
+    }
 
-/* ---------- STACK ---------- */
-.stack-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(262px,1fr)); gap: 16px; }
-.stack-card { background: var(--bg-alt); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
-.stack-card h4 { font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; color: var(--acc); margin-bottom: 12px; font-weight: 700; }
-.stack-card ul { list-style: none; display: flex; flex-direction: column; gap: 7px; }
-.stack-card li { color: var(--muted); font-size: .89rem; }
-.stack-card li b { color: var(--txt); font-weight: 600; }
+    a:hover {
+      text-decoration: underline;
+    }
 
-/* ---------- CONTACT ---------- */
-.contact-box {
-  background: linear-gradient(150deg, rgba(91,163,255,.08), rgba(139,92,255,.05));
-  border: 1px solid rgba(91,163,255,.25); border-radius: 18px;
-  padding: 46px 40px; text-align: center;
-}
-.contact-box h2 { margin-bottom: 12px; }
-.contact-box p { color: var(--muted); max-width: 54ch; margin: 0 auto 26px; }
-.contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    :focus-visible {
+      outline: 2px solid var(--acc);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
 
-footer { border-top: 1px solid var(--line); padding: 26px 0; margin-top: 40px; }
-.foot { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; color: var(--dim); font-size: .85rem; }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
 
-@media (max-width: 600px) {
-  .hero { padding: 58px 0 46px; }
-  .contact-box { padding: 32px 22px; }
-  .card { padding: 20px; }
-}
-</style>
+    .skip {
+      position: absolute;
+      left: -9999px;
+    }
+
+    .skip:focus {
+      left: 12px;
+      top: 12px;
+      background: var(--card);
+      padding: 10px 16px;
+      border-radius: 8px;
+      z-index: 200;
+    }
+
+    .wrap {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ---------- NAV ---------- */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(8, 12, 23, .86);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 16px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--txt);
+    }
+
+    .brand span {
+      color: var(--acc);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 26px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: .92rem;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--txt);
+      text-decoration: none;
+    }
+
+    @media (max-width: 760px) {
+      .nav-links a.nav-hide {
+        display: none;
+      }
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      padding: 92px 0 76px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -200px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 820px;
+      height: 520px;
+      background: radial-gradient(ellipse, rgba(91, 163, 255, .14), transparent 68%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: .82rem;
+      font-weight: 600;
+      letter-spacing: .03em;
+      color: var(--green);
+      background: rgba(47, 191, 111, .09);
+      border: 1px solid rgba(47, 191, 111, .24);
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 8px var(--green);
+    }
+
+    h1 {
+      font-size: clamp(2.35rem, 6.2vw, 3.6rem);
+      line-height: 1.08;
+      letter-spacing: -.035em;
+      font-weight: 800;
+      margin-bottom: 22px;
+    }
+
+    h1 .grad {
+      background: linear-gradient(100deg, var(--acc), var(--acc-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p.lead {
+      color: var(--muted);
+      font-size: 1.12rem;
+      max-width: 68ch;
+      margin-bottom: 14px;
+    }
+
+    .hero p.lead strong {
+      color: var(--txt);
+      font-weight: 600;
+    }
+
+    .ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: .95rem;
+      border: 1px solid transparent;
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+    }
+
+    .btn:hover {
+      text-decoration: none;
+      transform: translateY(-2px);
+    }
+
+    .btn.main {
+      background: linear-gradient(100deg, var(--acc), var(--acc-2));
+      color: #fff;
+      box-shadow: 0 6px 22px -8px rgba(91, 163, 255, .6);
+    }
+
+    .btn.ghost {
+      border-color: var(--line);
+      color: var(--txt);
+      background: var(--card);
+    }
+
+    .btn.ghost:hover {
+      border-color: var(--acc);
+    }
+
+    /* ---------- STATS ---------- */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 14px;
+      margin-top: 50px;
+    }
+
+    .stat {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+
+    .stat .n {
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -.02em;
+      color: var(--acc);
+    }
+
+    .stat .l {
+      font-size: .82rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* ---------- SECTIONS ---------- */
+    section {
+      padding: 68px 0;
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      letter-spacing: -.02em;
+      font-weight: 700;
+    }
+
+    h2 .num {
+      color: var(--acc);
+      font-family: "JetBrains Mono", monospace;
+      font-size: .95rem;
+      margin-right: 10px;
+    }
+
+    .sec-sub {
+      color: var(--muted);
+      font-size: .93rem;
+      max-width: 62ch;
+    }
+
+    .subsection {
+      margin-top: 40px;
+    }
+
+    .subsection>h3 {
+      font-size: 1.05rem;
+      color: var(--muted);
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    /* ---------- CAPABILITIES ---------- */
+    .caps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .cap {
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+    }
+
+    .cap h4 {
+      font-size: .95rem;
+      margin-bottom: 8px;
+      color: var(--txt);
+    }
+
+    .cap p {
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    /* ---------- CARDS ---------- */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      border-left: 3px solid var(--line);
+      transition: border-color .2s ease, transform .2s ease, background .2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      background: var(--card-hover);
+      border-color: var(--acc);
+      border-left-color: var(--acc);
+    }
+
+    .card.featured {
+      grid-column: 1 / -1;
+      border-left-color: var(--acc);
+      background: linear-gradient(160deg, rgba(91, 163, 255, .07), var(--card) 55%);
+      border-color: rgba(91, 163, 255, .28);
+    }
+
+    .card.ml {
+      border-left-color: var(--acc-2);
+    }
+
+    .card.ml:hover {
+      border-color: var(--acc-2);
+      border-left-color: var(--acc-2);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      letter-spacing: -.01em;
+    }
+
+    .card h3 a {
+      color: var(--txt);
+    }
+
+    .card h3 a:hover {
+      color: var(--acc);
+      text-decoration: none;
+    }
+
+    .badge {
+      font-size: .67rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      padding: 3px 9px;
+      border-radius: 5px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      background: rgba(91, 163, 255, .12);
+      color: var(--acc);
+      border: 1px solid rgba(91, 163, 255, .25);
+    }
+
+    .badge.ai {
+      background: rgba(139, 92, 255, .12);
+      color: #a78bfa;
+      border-color: rgba(139, 92, 255, .3);
+    }
+
+    .badge.web {
+      background: rgba(47, 191, 111, .12);
+      color: var(--green);
+      border-color: rgba(47, 191, 111, .3);
+    }
+
+    .card>p {
+      color: var(--muted);
+      font-size: .92rem;
+      margin-bottom: 14px;
+    }
+
+    .feats {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+
+    .feats li {
+      position: relative;
+      padding-left: 20px;
+      font-size: .885rem;
+      color: var(--muted);
+    }
+
+    .feats li::before {
+      content: "▸";
+      position: absolute;
+      left: 2px;
+      color: var(--acc);
+      font-size: .75rem;
+    }
+
+    .card.ml .feats li::before {
+      color: var(--acc-2);
+    }
+
+    .feats li b {
+      color: var(--txt);
+      font-weight: 600;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: auto;
+    }
+
+    .tag {
+      font-size: .73rem;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      color: var(--muted);
+    }
+
+    .card-links {
+      display: flex;
+      gap: 14px;
+      margin-top: 14px;
+      font-size: .86rem;
+      font-weight: 600;
+    }
+
+    /* ---------- STACK ---------- */
+    .stack-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(262px, 1fr));
+      gap: 16px;
+    }
+
+    .stack-card {
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+    }
+
+    .stack-card h4 {
+      font-size: .78rem;
+      text-transform: uppercase;
+      letter-spacing: .07em;
+      color: var(--acc);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .stack-card ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .stack-card li {
+      color: var(--muted);
+      font-size: .89rem;
+    }
+
+    .stack-card li b {
+      color: var(--txt);
+      font-weight: 600;
+    }
+
+    /* ---------- CONTACT ---------- */
+    .contact-box {
+      background: linear-gradient(150deg, rgba(91, 163, 255, .08), rgba(139, 92, 255, .05));
+      border: 1px solid rgba(91, 163, 255, .25);
+      border-radius: 18px;
+      padding: 46px 40px;
+      text-align: center;
+    }
+
+    .contact-box h2 {
+      margin-bottom: 12px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      max-width: 54ch;
+      margin: 0 auto 26px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 26px 0;
+      margin-top: 40px;
+    }
+
+    .foot {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--dim);
+      font-size: .85rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 58px 0 46px;
+      }
+
+      .contact-box {
+        padding: 32px 22px;
+      }
+
+      .card {
+        padding: 20px;
+      }
+
+      .grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .nav-links {
+        gap: 14px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<a class="skip" href="#work">Skip to content</a>
+  <a class="skip" href="#projects">Skip to content</a>
 
-<header>
-  <div class="wrap nav">
-    <a href="#" class="brand">sreelekha<span>.</span>dev</a>
-    <nav class="nav-links">
-      <a href="#work">Work</a>
-      <a href="#stack">Stack</a>
-      <a href="#contact">Contact</a>
-      <a class="nav-hide" href="https://github.com/sreelekha-22" target="_blank" rel="noopener">GitHub &#8599;</a>
-    </nav>
-  </div>
-</header>
-
-<!-- HERO -->
-<div class="hero">
-  <div class="wrap hero-inner">
-    <span class="eyebrow"><span class="dot"></span> Available for full-stack roles</span>
-    <h1>Sreelekha Guda<br><span class="grad">Full-Stack Developer</span></h1>
-    <p class="lead">
-      I build production systems end to end — <strong>React and TypeScript</strong> on the front,
-      <strong>Spring Boot and Kafka</strong> behind it, plus the <strong>applied ML</strong> that
-      powers them. My flagship build, Vykronis, detects production incidents, investigates root
-      cause with a tool-constrained agent, and remediates only after a human approves.
-    </p>
-    <div class="ctas">
-      <a class="btn main" href="resume.pdf" download="Sreelekha-Guda-Resume.pdf">Download resume</a>
-      <a class="btn ghost" href="https://github.com/sreelekha-22/Vykronis" target="_blank" rel="noopener">View Flagship Project</a>
-      <a class="btn ghost" href="#work">Browse the work</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/sreelekha-guda-051473243" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="brand">J Nigazh Drescothick<span>.</span></a>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a class="nav-hide" href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-    <div class="stats">
-      <div class="stat"><div class="n">9</div><div class="l">Shipped projects</div></div>
-      <div class="stat"><div class="n">9</div><div class="l">Spring Boot microservices</div></div>
-      <div class="stat"><div class="n">298</div><div class="l">Automated tests</div></div>
-      <div class="stat"><div class="n">6</div><div class="l">Kafka event topics</div></div>
-    </div>
-  </div>
-</div>
+  </header>
 
-<!-- WHAT I DO -->
-<section id="focus">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2><span class="num">01</span>What I Build</h2>
-      <span class="sec-sub">The three things I reach for most, and the standard I hold them to.</span>
-    </div>
-    <div class="caps">
-      <div class="cap">
-        <h4>Event-driven backends</h4>
-        <p>Spring Boot services on Kafka and Kafka Streams, versioned JSON-Schema contracts, PostgreSQL with Flyway migrations, and Redis where caching earns its place.</p>
-      </div>
-      <div class="cap">
-        <h4>Typed React front ends</h4>
-        <p>React with TypeScript, Redux Toolkit for state and Recharts for dashboards, built on Vite or Next.js. State kept normalised rather than mirrored by hand.</p>
-      </div>
-      <div class="cap">
-        <h4>Applied ML, shipped</h4>
-        <p>Transfer learning with VGG19, sequence models with Keras, Whisper and MediaPipe for multimodal work — packaged behind an API rather than left in a notebook.</p>
-      </div>
-      <div class="cap">
-        <h4>Correct under failure</h4>
-        <p>Tests, migrations, health checks and fail-closed policy on anything that touches production. An automation that guesses is worse than one that stops.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- WORK -->
-<section id="work">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2><span class="num">02</span>Selected Work</h2>
-      <span class="sec-sub">Every project below is public and readable — the claims link straight to the code.</span>
-    </div>
-    <div class="grid">
-
-      <article class="card featured">
-        <div class="card-top">
-          <h3><a href="https://github.com/sreelekha-22/Vykronis" target="_blank" rel="noopener">Vykronis — Autonomous Incident Response</a></h3>
-          <span class="badge">Flagship</span>
-        </div>
-        <p>
-          A closed-loop, human-gated incident-response platform. Detects production anomalies,
-          investigates root cause with a tool-constrained AI agent (with deterministic rule-based
-          fallback), gates every action through a fail-closed policy engine, and remediates only
-          after explicit human approval.
-        </p>
-        <ul class="feats">
-          <li><b>9 Spring Boot microservices</b> across a 14-module Maven build, wired together as one Docker Compose stack</li>
-          <li><b>Event-driven core</b> — 6 Kafka topics with versioned JSON-Schema contracts (metrics, traces, JFR, alerts, deployments, remediation)</li>
-          <li><b>Kafka Streams correlation engine</b> — 60s windowed detection with a GlobalKTable deployment join and ranked severity</li>
-          <li><b>9-state incident state machine</b> persisted in PostgreSQL via Flyway; every transition auditable</li>
-          <li><b>Tool-constrained AI agent</b> — hypotheses are never fabricated; deterministic fallback when infrastructure degrades</li>
-          <li><b>Fail-closed policy matrix</b> — service-to-service automation denied in production; only a named human approver can authorise</li>
-          <li><b>Verified end to end</b> — a 14-event synthetic burst drove OPEN → HYPOTHESIS_READY → AWAITING_APPROVAL → REMEDIATING in 0.8 min on a 7.9 GB laptop</li>
-        </ul>
-        <div class="card-links"><a href="https://github.com/sreelekha-22/Vykronis" target="_blank" rel="noopener">Source →</a></div>
-        <div class="tags">
-          <span class="tag">Java 25</span><span class="tag">Spring Boot 4</span><span class="tag">Spring Cloud</span>
-          <span class="tag">Apache Kafka</span><span class="tag">Kafka Streams</span><span class="tag">PostgreSQL</span>
-          <span class="tag">Flyway</span><span class="tag">Redis</span><span class="tag">Spring AI</span>
-          <span class="tag">Ollama</span><span class="tag">OpenTelemetry</span><span class="tag">Docker Compose</span>
-          <span class="tag">Helm / kind</span><span class="tag">GitHub Actions</span><span class="tag">Next.js</span>
-        </div>
-      </article>
-
-      <div class="subsection" style="grid-column: 1 / -1;">
-        <h3>Full-stack applications</h3>
-      </div>
-
-      <article class="card">
-        <div class="card-top">
-          <h3><a href="https://github.com/sreelekha-22/Absentra" target="_blank" rel="noopener">Absentra — Leave Management</a></h3>
-          <span class="badge web">React · TypeScript</span>
-        </div>
-        <p>
-          A responsive leave management system with role-based access for <b>Employees, Managers and
-          HR</b>, covering the full leave lifecycle from application to approval.
-        </p>
-        <ul class="feats">
-          <li><b>Three-tier RBAC</b> — employees apply and track; managers approve or reject team requests; HR owns the roster and role assignment</li>
-          <li><b>Modern state layer</b> — Redux Toolkit with react-redux, plus Recharts for the reporting dashboards</li>
-          <li><b>Balances that stay correct</b> — leave balances adjust automatically as requests are approved</li>
-          <li><b>Typed end to end</b> — TypeScript across components, with role-gated routes</li>
-        </ul>
-        <div class="card-links"><a href="https://github.com/sreelekha-22/Absentra" target="_blank" rel="noopener">Source →</a></div>
-        <div class="tags">
-          <span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Redux Toolkit</span>
-          <span class="tag">Recharts</span><span class="tag">Vite</span><span class="tag">React Router</span><span class="tag">json-server</span>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-top">
-          <h3><a href="https://github.com/sreelekha-22/UrlShorty" target="_blank" rel="noopener">UrlShorty — URL Shortener API</a></h3>
-          <span class="badge">Java</span>
-        </div>
-        <p>
-          A URL shortening service in the spirit of Bitly — 8-character alphanumeric keys, fast
-          redirection, JWT-secured APIs and per-link click analytics.
-        </p>
-        <ul class="feats">
-          <li><b>RESTful Spring Boot API</b> with DTO-layered separation and JPA persistence on MySQL</li>
-          <li><b>JWT and Spring Security</b> — a token is issued at login and verified on every protected route</li>
-          <li><b>Click analytics</b> — every redirect records a click event, with per-URL and total endpoints</li>
-          <li><b>Credentials out of git</b> — database password and signing key come from the environment, with an example file and no committed secrets</li>
-        </ul>
-        <div class="card-links"><a href="https://github.com/sreelekha-22/UrlShorty" target="_blank" rel="noopener">Source →</a></div>
-        <div class="tags">
-          <span class="tag">Java 21</span><span class="tag">Spring Boot 3</span><span class="tag">Spring Security</span>
-          <span class="tag">JWT</span><span class="tag">MySQL</span><span class="tag">JPA</span>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-top">
-          <h3><a href="https://github.com/sreelekha-22/Appointments-Made-Easy" target="_blank" rel="noopener">Appointments Made Easy</a></h3>
-          <span class="badge web">Node · Express</span>
-        </div>
-        <p>
-          Two-sided scheduling that removes the back-and-forth of booking, with
-          <b>automated email notifications</b> on every confirmation, reschedule and cancellation.
-        </p>
-        <ul class="feats">
-          <li><b>Node + Express</b> backend with server-rendered EJS views and Mongoose models</li>
-          <li><b>Automated comms</b> — Nodemailer and Mailgen handle the email so nobody has to chase the other party</li>
-          <li><b>Two roles</b> — students and faculty each get a separate dashboard and auth flow</li>
-          <li><b>Encrypted fields</b> — sensitive data encrypted at rest rather than stored as plain text</li>
-        </ul>
-        <div class="card-links"><a href="https://github.com/sreelekha-22/Appointments-Made-Easy" target="_blank" rel="noopener">Source →</a></div>
-        <div class="tags">
-          <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">EJS</span>
-          <span class="tag">MongoDB</span><span class="tag">Passport</span><span class="tag">Nodemailer</span>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-top">
-          <h3><a href="https://github.com/sreelekha-22/WatchHub" target="_blank" rel="noopener">Watch Hub — Video Platform</a></h3>
-          <span class="badge web">React · Express</span>
-        </div>
-        <p>
-          A full-stack video platform with a filterable library and a complete admin CRUD surface.
-          I wrote the first version with plaintext passwords and open routes, then rewrote the auth
-          layer properly.
-        </p>
-        <ul class="feats">
-          <li><b>Rewritten auth</b> — bcrypt hashing and signed tokens, with admin routes enforced server-side rather than hidden in the UI</li>
-          <li><b>No credential endpoint</b> — the old route that returned admin passwords to any caller is gone</li>
-          <li><b>Admin CRUD</b> — add, edit and delete with server-generated ids</li>
-          <li><b>Documented honestly</b> — the README names the original weaknesses and the fix for each</li>
-        </ul>
-        <div class="card-links"><a href="https://github.com/sreelekha-22/WatchHub" target="_blank" rel="noopener">Source →</a></div>
-        <div class="tags">
-          <span class="tag">React</span><span class="tag">Express</span><span class="tag">MongoDB</span>
-          <span class="tag">bcrypt</span><span class="tag">JWT</span><span class="tag">Bootstrap</span>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-top">
-          <h3><a href="https://github.com/sreelekha-22/LanguageProfilingApp_1" target="_blank" rel="noopener">Language Profiling Application</a></h3>
-          <span class="badge web">React · FastAPI</span>
-        </div>
-        <p>
-          A full-stack app that records video, transcribes speech with OpenAI Whisper, and builds a
-          language profile from two rounds of structured speaking.
-        </p>
-        <ul class="feats">
-          <li><b>Multimodal analysis</b> — audio from Whisper combined with MediaPipe video frames for facial expression and confidence signals</li>
-          <li><b>Rich metrics</b> — fluency, vocabulary richness, grammar patterns, fillers and pauses</li>
-          <li><b>Two-round protocol</b> — impromptu topic, then a user-chosen topic</li>
-          <li><b>Honest scoring</b> — the README separates metrics that are genuinely computed from fields that are still hardcoded placeholders</li>
-          <li><b>100% local</b> — Whisper, spaCy and MediaPipe run on-device; no API keys, nothing leaves the machine</li>
-        </ul>
-        <div class="card-links"><a href="https://github.com/sreelekha-22/LanguageProfilingApp_1" target="_blank" rel="noopener">Source →</a></div>
-        <div class="tags">
-          <span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">Python</span>
-          <span class="tag">Whisper</span><span class="tag">spaCy</span><span class="tag">MediaPipe</span>
-        </div>
-      </article>
-
-      <div class="subsection" style="grid-column: 1 / -1;">
-        <h3>Applied AI &amp; ML</h3>
-      </div>
-
-      <article class="card ml">
-        <div class="card-top">
-          <h3><a href="https://github.com/sreelekha-22/lessongen" target="_blank" rel="noopener">lessongen — Self-Evaluating Lesson Generator</a></h3>
-          <span class="badge ai">Agentic AI</span>
-        </div>
-        <p>
-          An agentic <b>generate → evaluate → regenerate</b> loop that writes a lesson, judges it
-          against a hard pass/fail rubric, and regenerates until it clears the bar — shipping the
-          verified lesson together with a full rejection-log audit trail.
-        </p>
-        <ul class="feats">
-          <li><b>13 checkpoints, no partial credit</b> — deterministic (textstat, wordfreq, parse) and LLM-judge hybrid</li>
-          <li><b>Self-evolving memory</b> — append-only JSONL event log; thresholds adapt within hard caps and are never removed</li>
-          <li><b>Audit the judge</b> — a golden-set harness measures stability and ground-truth agreement; an unstable judge fails CI</li>
-          <li><b>Cost and provenance</b> — token usage, USD estimate and git sha recorded per run</li>
-          <li><b>Model-agnostic</b> — LiteLLM across OpenAI, Anthropic and Ollama; a deterministic stub runs offline with no API key</li>
-        </ul>
-        <div class="card-links"><a href="https://github.com/sreelekha-22/lessongen" target="_blank" rel="noopener">Source →</a></div>
-        <div class="tags">
-          <span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">LiteLLM</span>
-          <span class="tag">Pydantic</span><span class="tag">LangSmith</span><span class="tag">pytest</span>
-        </div>
-      </article>
-
-      <article class="card ml">
-        <div class="card-top">
-          <h3><a href="https://github.com/sreelekha-22/ML_projects/tree/main/Med_Plant_Detection" target="_blank" rel="noopener">Medicinal Plant Detection</a></h3>
-          <span class="badge ai">Computer Vision</span>
-        </div>
-        <p>
-          An <b>80-class</b> Ayurvedic medicinal-plant identifier. Point a camera at a leaf and it
-          tells you whether that is <b>Tulsi</b>, <b>Neem</b>, <b>Amla</b>, <b>Turmeric</b>,
-          <b>Ashoka</b>, <b>Brahmi</b> or one of 77 others.
-        </p>
-        <ul class="feats">
-          <li><b>Transfer learning</b> — frozen VGG19 backbone on ImageNet weights with a single <code>Dense(80, softmax)</code> head</li>
-          <li><b>Augmentation</b> — rescale, shear, zoom, horizontal flip, 80/20 stratified split</li>
-          <li><b>Early stopping</b> — monitors <code>val_loss</code> and restores the best weights</li>
-          <li><b>Served, not just trained</b> — Flask upload page with a <code>/predict</code> endpoint returning class and confidence</li>
-        </ul>
-        <div class="card-links"><a href="https://github.com/sreelekha-22/ML_projects/tree/main/Med_Plant_Detection" target="_blank" rel="noopener">Source →</a></div>
-        <div class="tags">
-          <span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">Keras</span>
-          <span class="tag">VGG19</span><span class="tag">OpenCV</span><span class="tag">Flask</span>
-          <span class="tag">Transfer Learning</span><span class="tag">Jupyter</span>
-        </div>
-      </article>
-
-      <article class="card ml">
-        <div class="card-top">
-          <h3><a href="https://github.com/sreelekha-22/ML_projects/tree/main/Fake_News_DetectionHK" target="_blank" rel="noopener">Fake News Detection</a></h3>
-          <span class="badge ai">Deep Learning</span>
-        </div>
-        <p>
-          Real-time news classification that labels an article real or fake, trained on a Kaggle
-          dataset with an LSTM model at roughly <b>94% accuracy</b>.
-        </p>
-        <ul class="feats">
-          <li><b>LSTM sequence model</b> — TensorFlow and Keras for text sequence classification</li>
-          <li><b>Full-stack delivery</b> — React front end over a Flask inference API</li>
-          <li><b>Actionable output</b> — a prediction and confidence score per request</li>
-        </ul>
-        <div class="card-links"><a href="https://github.com/sreelekha-22/ML_projects/tree/main/Fake_News_DetectionHK" target="_blank" rel="noopener">Source →</a></div>
-        <div class="tags">
-          <span class="tag">React</span><span class="tag">Flask</span><span class="tag">Python</span>
-          <span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">LSTM</span>
-        </div>
-      </article>
-
-      <article class="card ml">
-        <div class="card-top">
-          <h3><a href="https://github.com/sreelekha-22/ML_projects/tree/main/Poultry_disease_detection" target="_blank" rel="noopener">Poultry Disease Detection</a></h3>
-          <span class="badge ai">Computer Vision</span>
-        </div>
-        <p>
-          A 4-class image classifier for <b>early detection of disease in poultry flocks</b> — aimed
-          at catching coccidiosis, Newcastle disease and salmonellosis before they spread.
-        </p>
-        <ul class="feats">
-          <li><b>Classes</b> — <code>cocci</code> · <code>healthy</code> · <code>ncd</code> · <code>salmo</code></li>
-          <li><b>Same architecture</b> — frozen VGG19 with a dense softmax head, trained on a separate dataset</li>
-          <li><b>Augmented training</b> — <code>ImageDataGenerator</code> with a 20% validation holdout</li>
-          <li><b>Early stopping</b> — <code>val_loss</code> monitored, best weights restored</li>
-        </ul>
-        <div class="card-links"><a href="https://github.com/sreelekha-22/ML_projects/tree/main/Poultry_disease_detection" target="_blank" rel="noopener">Source →</a></div>
-        <div class="tags">
-          <span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">Keras</span>
-          <span class="tag">VGG19</span><span class="tag">OpenCV</span><span class="tag">Jupyter</span>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- STACK -->
-<section id="stack">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2><span class="num">03</span>Tech Stack</h2>
-      <span class="sec-sub">Grouped by the job each tool does, not by how long the list is.</span>
-    </div>
-    <div class="stack-grid">
-      <div class="stack-card">
-        <h4>Frontend</h4>
-        <ul>
-          <li><b>React</b> — hooks, component architecture</li>
-          <li><b>Next.js</b> · <b>React Router</b></li>
-          <li><b>TypeScript</b> — typed, maintainable codebases</li>
-          <li><b>Redux Toolkit</b> — predictable, normalised state</li>
-          <li><b>Recharts</b> — dashboards and reporting</li>
-          <li><b>Vite</b> — fast builds and DX</li>
-          <li><b>EJS</b> — server-side templating</li>
-        </ul>
-      </div>
-      <div class="stack-card">
-        <h4>Backend</h4>
-        <ul>
-          <li><b>Java 25</b> · <b>Spring Boot 4</b> · <b>Spring Cloud</b></li>
-          <li><b>Node.js</b> · <b>Express</b></li>
-          <li><b>Python</b> · <b>FastAPI</b> · <b>Flask</b></li>
-          <li>REST APIs, MVC, DTO layering</li>
-          <li>Microservices, event-driven design</li>
-        </ul>
-      </div>
-      <div class="stack-card">
-        <h4>Data &amp; Messaging</h4>
-        <ul>
-          <li><b>PostgreSQL</b> + <b>Flyway</b> migrations</li>
-          <li><b>MongoDB</b></li>
-          <li><b>MySQL</b> + <b>JPA</b></li>
-          <li><b>Redis</b> — learn store and caching</li>
-          <li><b>Apache Kafka</b> · <b>Kafka Streams</b></li>
-          <li>JSON-Schema versioned contracts</li>
-        </ul>
-      </div>
-      <div class="stack-card">
-        <h4>AI / ML</h4>
-        <ul>
-          <li><b>TensorFlow</b> · <b>Keras</b> · <b>LSTM</b></li>
-          <li><b>OpenAI Whisper</b> · <b>spaCy</b> · <b>MediaPipe</b></li>
-          <li><b>LangGraph</b> · <b>LiteLLM</b> agent orchestration</li>
-          <li><b>Spring AI</b> · local models via <b>Ollama</b></li>
-          <li>Applied CV and NLP on real datasets</li>
-        </ul>
-      </div>
-      <div class="stack-card">
-        <h4>DevOps &amp; Infra</h4>
-        <ul>
-          <li><b>Docker</b> · <b>Docker Compose</b></li>
-          <li><b>Helm</b> · <b>kind</b> (Kubernetes locally)</li>
-          <li><b>GitHub Actions</b> CI/CD</li>
-          <li>GraalVM native-image builds</li>
-          <li>Memory-budgeted, resource-constrained stacks</li>
-        </ul>
-      </div>
-      <div class="stack-card">
-        <h4>Observability</h4>
-        <ul>
-          <li><b>OpenTelemetry</b> tracing</li>
-          <li><b>JFR</b> streaming for diagnostics</li>
-          <li><b>Prometheus</b> · <b>Grafana</b></li>
-          <li>Optional <b>OpenSearch</b> evidence search</li>
-          <li>Structured audit trails</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="wrap">
-    <div class="contact-box">
-      <h2>Let's build something solid</h2>
-      <p>
-        I'm open to full-stack and backend engineering roles. If you're hiring and want to see how I
-        think about systems, I'd love to talk.
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <span class="eyebrow"><span class="dot"></span> Aspiring  Full Stack Developer</span>
+      <h1>J Nigazh Drescothick<br><span class="grad"> Full Stack Developer</span></h1>
+      <p class="lead">
+        Motivated aspiring  Full Stack Developer with hands-on project experience in
+        <strong>Java, Spring Boot, PostgreSQL, REST APIs and React.js</strong>. Familiar with
+        object-oriented programming, database integration, authentication and end-to-end web
+        application development. Seeking an entry-level full stack developer role to apply my
+        technical skills, contribute to software projects and grow as a developer.
       </p>
-      <div class="contact-links">
-        <a class="btn main" href="resume.pdf" download="Sreelekha-Guda-Resume.pdf">Download resume</a>
-        <a class="btn ghost" href="mailto:sreelekha2.guda@gmail.com">Email me</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/sreelekha-guda-051473243" target="_blank" rel="noopener">LinkedIn &#8599;</a>
-        <a class="btn ghost" href="https://github.com/sreelekha-22" target="_blank" rel="noopener">GitHub &#8599;</a>
+      <div class="ctas">
+        <a class="btn main" href="mailto:drescothick111@gmail.com">Email me</a>
+        <a class="btn ghost" href="#projects">View projects</a>
+        <a class="btn ghost" href="tel:7092175142">Call me</a>
       </div>
     </div>
   </div>
-</section>
 
-<footer>
-  <div class="wrap foot">
-    <span>&copy; 2026 Sreelekha Guda — Full-Stack Developer</span>
-    <span class="mono">Hyderabad, Telangana, India</span>
-  </div>
-</footer>
+  <!-- CAREER OBJECTIVE -->
+  <section id="objective">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="num">01</span>Career Objective</h2>
+        <span class="sec-sub">My goal as I begin my career in software development.</span>
+      </div>
+      <div class="caps">
+        <div class="cap">
+          <h4>My objective</h4>
+          <p>To begin my career as a Full Stack Developer, contribute to real-world software projects, strengthen my
+            backend and frontend expertise, and keep improving my problem-solving and programming skills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="num">02</span>Projects</h2>
+        <span class="sec-sub">Full-stack applications built with Java, Spring Boot, PostgreSQL and React.js.</span>
+      </div>
+      <div class="grid">
+
+        <article class="card featured">
+          <div class="card-top">
+            <h3>Dry Fish E-Commerce Platform</h3>
+            <span class="badge">Full Stack</span>
+          </div>
+          <p>A full-stack web application for browsing and purchasing dry fish products.</p>
+          <ul class="feats">
+            <li>Product search, filtering and category-based browsing</li>
+            <li>Shopping cart and order management</li>
+            <li>React frontend components integrated with backend REST APIs</li>
+            <li>Admin functionality for product and inventory management</li>
+            <li>PostgreSQL application data storage</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">React.js</span><span
+              class="tag">PostgreSQL</span>
+          </div>
+        </article>
+
+        <div class="subsection" style="grid-column: 1 / -1;">
+          <h3>Full-stack application</h3>
+        </div>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Blood Donation Management System</h3>
+            <span class="badge web">Backend</span>
+          </div>
+          <p>A web-based system for managing blood donors and blood inventory.</p>
+          <ul class="feats">
+            <li>Donor management and blood request handling</li>
+            <li>PostgreSQL storage for donor and inventory information</li>
+            <li>Backend development and authentication</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="num">03</span>Skills</h2>
+        <span class="sec-sub">Technologies and fundamentals I have listed in my skill set.</span>
+      </div>
+      <div class="stack-grid">
+        <div class="stack-card">
+          <h4>Languages</h4>
+          <ul>
+            <li>Java</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>SQL</li>
+          </ul>
+        </div>
+        <div class="stack-card">
+          <h4>Frontend</h4>
+          <ul>
+            <li>React.js</li>
+            <li>HTML5</li>
+            <li>CSS3</li>
+          </ul>
+        </div>
+        <div class="stack-card">
+          <h4>Backend</h4>
+          <ul>
+            <li>Spring Boot</li>
+            <li>REST APIs</li>
+            <li>Spring Security</li>
+            <li>JWT authentication</li>
+          </ul>
+        </div>
+        <div class="stack-card">
+          <h4>Database</h4>
+          <ul>
+            <li>PostgreSQL</li>
+          </ul>
+        </div>
+        <div class="stack-card">
+          <h4>Tools</h4>
+          <ul>
+            <li>IntelliJ IDEA</li>
+            <li>Git</li>
+            <li>GitHub</li>
+          </ul>
+        </div>
+        <div class="stack-card">
+          <h4>Fundamentals</h4>
+          <ul>
+            <li>Object-Oriented Programming (OOP)</li>
+            <li>Data Structures and Algorithms (DSA)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="num">04</span>Education</h2>
+      </div>
+      <div class="caps">
+        <div class="cap">
+          <h4>Bachelor of Engineering (B.E.), Computer Science and Engineering</h4>
+          <p>Syed Ammal Engineering College<br />2023 – 2027</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <h2>Get in touch</h2>
+        <p>I am seeking an entry-level Java Full Stack Developer role. Feel free to contact me.</p>
+        <div class="contact-links">
+          <a class="btn main" href="mailto:drescothick111@gmail.com">Email me</a>
+          <a class="btn ghost" href="tel:7092175142">7092175142</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot">
+      <span>&copy; 2026 J Nigazh Drescothick — Aspiring Full Stack Developer</span>
+      <span class="mono"><a href="mailto:drescothick111@gmail.com">drescothick111@gmail.com</a></span>
+    </div>
+  </footer>
 </body>
+
 </html>
