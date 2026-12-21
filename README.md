@@ -12,6 +12,11 @@ npm run dev
 
 Then visit `http://localhost:3000`. The server uses Node.js built-ins, so no dependencies need to be installed.
 
+## Deploy to Vercel
+
+Vercel builds the static site with `npm run build` and serves the generated `dist` directory.
+The deployment configuration is included in `vercel.json`.
+
 ## Portfolio content
 
 The site includes a career objective, two project summaries, skills, education and contact
